@@ -7,14 +7,24 @@ export default function Contact() {
     register,
     handleSubmit,
     reset,
-    formState: { errors },
+    formState: { errors, isSubmitting },
   } = useForm();
 
   const onSubmit = async (data) => {
     try {
-      await axios.post("https://getform.io/f/raeqjora", data);
-      toast.success("Your message has been sent successfully!");
-      reset();
+      const response = await axios.post("https://api.web3forms.com/submit", {
+        access_key: "7d9f7b38-27cf-4107-8a52-9a1232dcfde6", 
+        name: data.name,
+        email: data.email,
+        message: data.message,
+      });
+
+      if (response.data.success) {
+        toast.success("Your message has been sent successfully!");
+        reset();
+      } else {
+        toast.error("Failed to send message. Please try again.");
+      }
     } catch (error) {
       toast.error("Something went wrong. Please try again.");
       console.log(error);
@@ -100,9 +110,10 @@ export default function Contact() {
           {/* Submit Button */}
           <button
             type="submit"
-            className="w-full bg-black text-white py-2 rounded-lg font-semibold hover:bg-gray-800 transition"
+            disabled={isSubmitting}
+            className="w-full bg-black text-white py-2 rounded-lg font-semibold hover:bg-gray-800 transition disabled:bg-gray-400"
           >
-            Send Message
+            {isSubmitting ? "Sending..." : "Send Message"}
           </button>
         </form>
       </div>
