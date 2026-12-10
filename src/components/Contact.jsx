@@ -12,8 +12,9 @@ export default function Contact() {
 
   const onSubmit = async (data) => {
     try {
+      //for contact i used web3forms.com use this link to access
       const response = await axios.post("https://api.web3forms.com/submit", {
-        access_key: "7d9f7b38-27cf-4107-8a52-9a1232dcfde6", 
+        access_key: "7d9f7b38-27cf-4107-8a52-9a1232dcfde6",
         name: data.name,
         email: data.email,
         message: data.message,
