@@ -2,7 +2,7 @@ import java from "../../public/java.png";
 import reactjs from "../../public/reactjs.png";
 import mysql from "../../public/mysql.jpg";
 import springBoot from "../../public/springBoot.jpg";
-import springBoot from "../../public/ReactNative.jpg";
+import reactNative from "../../public/RecatNative.jpg";
 
 function PortFolio() {
   const cardItem = [
@@ -40,7 +40,7 @@ function PortFolio() {
     },
     {
       id: 5,
-      logo: react native,
+      logo: reactNative,
       name: "ReactNative",
       project: "Goyaah",
       source: "https://goyaah.in/",
