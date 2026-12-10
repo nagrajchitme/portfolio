@@ -29,7 +29,9 @@ export default function Home() {
                 "Nagraj Chitme",
                 "a Full-Stack Developer",
                 "a Mobile App Developer",
-                "a React Native Engineer",
+                "a React Native Developer",
+                "a Software Developer",
+                "a Java Developer",
               ]}
               typeSpeed={40}
               backSpeed={50}
