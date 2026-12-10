@@ -31,11 +31,10 @@ export default function About() {
           <li>
             <strong>MCA (Master of Computer Applications)</strong> —
             Visvesvaraya Technological University, Regional Campus, Kalaburagi
-            (2024)
           </li>
           <li>
             <strong>Bachelor of Science (Life Sciences)</strong> — Gulbarga
-            University (2022)
+            University
           </li>
         </ul>
       </section>
@@ -70,7 +69,7 @@ export default function About() {
               <li>Java (J2SE & J2EE)</li>
               <li>Spring Boot (REST APIs, JPA, MVC)</li>
               <li>Hibernate, JDBC</li>
-              <li>Node.js (Basics)</li>
+              <li>Node.js </li>
             </ul>
           </div>
 
@@ -83,6 +82,7 @@ export default function About() {
               <li>MySQL</li>
               <li>MongoDB</li>
               <li>Firebase (Firestore, Authentication)</li>
+              <li>PostgrlSQL</li>
             </ul>
           </div>
 
@@ -253,6 +253,23 @@ export default function About() {
       </section>
 
       <section className="mt-10">
+        {/* Goa Electronics Limited */}
+        <div>
+          <h3 className="text-xl font-semibold">
+            Goa Electronics Limited (Goa) —{" "}
+            <span className="text-gray-700">Software Engineer</span>
+          </h3>
+          <ul className="list-disc list-inside mt-2 text-gray-700 space-y-1">
+            <li>
+              Developed full-stack webservices using React, PostgreSQL.
+            </li>
+            <li>
+              work for Goa govt.
+            </li>
+            <li>Maintained store organization & visual standards.</li>
+          </ul>
+        </div>
+
         {/* Priacc Innovations */}
         <div className="mb-8">
           <h3 className="text-xl font-semibold">
@@ -276,7 +293,6 @@ export default function About() {
           </ul>
         </div>
 
-        
         {/* FirstCry */}
         <div>
           <h3 className="text-xl font-semibold">
@@ -292,9 +308,6 @@ export default function About() {
             <li>Collaborated with teammates to improve store performance.</li>
           </ul>
         </div>
-
-        
-        
       </section>
     </div>
   );
